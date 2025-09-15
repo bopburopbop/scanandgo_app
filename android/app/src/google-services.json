@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "903568422069",
+    "project_id": "qr-attendance-app-573fb",
+    "storage_bucket": "qr-attendance-app-573fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903568422069:android:869a74d4b068de1b703afc",
+        "android_client_info": {
+          "package_name": "com.example.qr_attendance_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "903568422069-md0co7fu5v9c7nmoruv8anh0kg9lb2cs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.qr_attendance_app",
+            "certificate_hash": "c99be6807f475a5794cdec640fc916f1f7089d56"
+          }
+        },
+        {
+          "client_id": "903568422069-5maraegtll09qu0vk7uvi1v6945gev27.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABnKZU9Ov5ScZW48U0MkX5CXVIyc4LVkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "903568422069-5maraegtll09qu0vk7uvi1v6945gev27.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
